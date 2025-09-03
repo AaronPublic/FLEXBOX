@@ -1,0 +1,117 @@
+h1 {
+    text-align: center;
+    color: white;
+    font-family: sans-serif; 
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    margin: 0px;
+}
+
+.container {
+    background-color: #FFFCFF;
+    width: 700px;
+    min-height: 100vh;
+    position: relative;
+    gap: 10px;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #52D6ED;
+    height: 100px;
+    width: 680px;
+    margin: 10px;
+    z-index: 1;
+    text-align: center;
+    color: white;
+    
+}
+
+.Contents {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.containerside {
+    height: 660px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.Hero {
+    background-color: #D9C9E4;
+    height: 300px;
+    width: 240px;
+}
+
+.SideBar {
+    background-color: #A0C264;
+    width: 240px;
+    height: 330px;
+}
+
+.rightside {
+    height: 660px;
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Main {
+    background-color: #F6C733;
+    height: 430px;
+    width: 430px;
+}
+
+.Extra {
+    background-color: #898989;
+    height: 200px;
+    width: 430px;
+}
+
+.container1 {
+    height: 120px;
+    width: 680px;
+    padding-left: 10px;
+    margin-top: -10px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.RI {
+    background-color: #2CB776;
+    width: 600px;
+    height: 130px
+}
+
+.RP {
+    background-color: #F5CCDE;
+    width: 200px;
+    height: 130px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FEA501;
+    margin: 20px;
+    margin-left: 10px;
+    width: 680px;
+    height: 100px;        
+}
